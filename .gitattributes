@@ -1,2 +1,6 @@
+# 加密所有文件
 * filter=git-crypt diff=git-crypt
+
+# 排除规则（放在最后，确保优先级更高）
 .gitattributes !filter !diff
+README.md !filter !diff
